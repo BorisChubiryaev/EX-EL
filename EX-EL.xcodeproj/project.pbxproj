@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E22DF9172F2AABBB0057F61E /* CoreXLSX in Frameworks */ = {isa = PBXBuildFile; productRef = E22DF9162F2AABBB0057F61E /* CoreXLSX */; };
+		E27094B92F2AA4C70083BA4C /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = E27094B82F2AA4C70083BA4C /* ZIPFoundation */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		E27094A72F2A9D540083BA4C /* EX-EL.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "EX-EL.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +28,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E22DF9172F2AABBB0057F61E /* CoreXLSX in Frameworks */,
+				E27094B92F2AA4C70083BA4C /* ZIPFoundation in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +72,8 @@
 			);
 			name = "EX-EL";
 			packageProductDependencies = (
+				E27094B82F2AA4C70083BA4C /* ZIPFoundation */,
+				E22DF9162F2AABBB0057F61E /* CoreXLSX */,
 			);
 			productName = "EX-EL";
 			productReference = E27094A72F2A9D540083BA4C /* EX-EL.app */;
@@ -94,6 +103,10 @@
 			);
 			mainGroup = E270949E2F2A9D540083BA4C;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E27094B72F2AA4C70083BA4C /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
+				E22DF9152F2AABBB0057F61E /* XCRemoteSwiftPackageReference "CoreXLSX" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = E27094A82F2A9D540083BA4C /* Products */;
 			projectDirPath = "";
@@ -325,6 +338,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E22DF9152F2AABBB0057F61E /* XCRemoteSwiftPackageReference "CoreXLSX" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/CoreOffice/CoreXLSX.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.14.2;
+			};
+		};
+		E27094B72F2AA4C70083BA4C /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/weichsel/ZIPFoundation";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.9.20;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E22DF9162F2AABBB0057F61E /* CoreXLSX */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E22DF9152F2AABBB0057F61E /* XCRemoteSwiftPackageReference "CoreXLSX" */;
+			productName = CoreXLSX;
+		};
+		E27094B82F2AA4C70083BA4C /* ZIPFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E27094B72F2AA4C70083BA4C /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
+			productName = ZIPFoundation;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = E270949F2F2A9D540083BA4C /* Project object */;
 }
